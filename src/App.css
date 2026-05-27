@@ -1,0 +1,75 @@
+.app {
+  width: 100%;
+  max-width: 680px;
+}
+
+.app-title {
+  font-family: 'Space Mono', monospace;
+  font-size: 22px;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.app-title .x-letter { color: var(--x); }
+.app-title .o-letter { color: var(--o); }
+
+.game-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.left {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.right {
+  flex: 1;
+  min-width: 200px;
+}
+
+.status {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+  text-align: center;
+  width: 100%;
+  max-width: 280px;
+  transition: background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.status.x-turn  { border-color: var(--x); color: var(--x); background: var(--x-bg); }
+.status.o-turn  { border-color: var(--o); color: var(--o); background: var(--o-bg); }
+.status.winner  { border-color: var(--win); color: var(--win); background: var(--win-bg); }
+.status.tie     { border-color: var(--muted); color: var(--text); }
+
+.reset-button {
+  background: var(--surface2);
+  color: var(--text);
+  border: 1px solid var(--border2);
+  border-radius: var(--r-sm);
+  padding: 9px 24px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.reset-button:hover {
+  background: var(--surface3);
+  border-color: var(--accent);
+  color: var(--accent);
+}

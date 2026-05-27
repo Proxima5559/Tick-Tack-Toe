@@ -1,0 +1,39 @@
+.square {
+  width: 80px;
+  height: 80px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-family: 'Space Mono', monospace;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+  outline: none;
+}
+
+.square:hover:not(.taken) {
+  background: var(--surface3);
+  border-color: var(--border2);
+}
+
+.square:active:not(.taken) {
+  transform: scale(0.94);
+}
+
+.square.x-mark { color: var(--x); }
+.square.o-mark { color: var(--o); }
+
+.square.highlight {
+  background: var(--win-bg);
+  border-color: var(--win);
+  animation: pulse 0.6s ease infinite alternate;
+}
+
+@keyframes pulse {
+  from { border-color: var(--win); }
+  to   { border-color: #34d399; }
+}
